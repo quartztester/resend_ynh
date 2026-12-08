@@ -1,6 +1,22 @@
 #!/bin/bash
+
+#=================================================
+# IMPORT GENERIC HELPERS
+#=================================================
+
 source _common.sh
 source /usr/share/yunohost/helpers
+
+#=================================================
+# UPGRADE
+#=================================================
+
 ynh_script_progression "Upgrading $app..."
+
 ynh_config_add_nginx
+
+#=================================================
+# END OF SCRIPT
+#=================================================
+
 ynh_script_progression "Upgrade of $app completed"
